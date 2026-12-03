@@ -196,109 +196,299 @@
       "title": "Винни-Пух и все-все-все",
       "source_url": "https://telegra.ph/Vinni-Puh-i-vse-vse-vse-09-03",
       "content_hash": "63dba457fd4b01b5560e627e0ec879253ad361d7cb70a13823cf7f98361b2b68",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/vinni-pukh-i-vse-vse-vse-63dba457fd.html"
+      "html_sha256": "0532ed299ee0dc8c8362155e8802c4bab373dae41420a35cc573eea83ad234b2",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/vinni-pukh-i-vse-vse-vse-63dba457fd.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "70dd6cc57526e341681522837d9c6acfae2eade93d915e4b6f5824e0c9d8ffda"
+      ]
     },
     {
       "title": "Как отдыхал подъёмный кран",
       "source_url": "https://telegra.ph/Kak-otdyhal-podyomnyj-kran-09-03",
       "content_hash": "e3fe1e9ed9c7c74b59d9a818700babdd74f60956499828bf5b342f792d0ff5db",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/kak-otdykhal-podyomnyy-kran-e3fe1e9ed9.html"
+      "html_sha256": "94a5e4c78b76ae15dd9d216eccc7d1969d3651f756a4b52d252c7bebed5bb77a",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/kak-otdykhal-podyomnyy-kran-e3fe1e9ed9.html",
+      "image_count": 10,
+      "expected_image_count": 10,
+      "image_sha256s": [
+        "8ac26b817b5f1397d45049fee36e4f040ddfcc9af94f5f425d4d076e9b311b5a",
+        "08cc082c5cbd3e2e734cf2583d429a3a74394aee761aef283bfc982f4dd0c5c1",
+        "29c3a426cced80980cf97c01363564f147b1a84ffe0b6690d9ed6d2552c7cd53",
+        "af0715b1374af524f70beae457ee10420dd7c48fd1caad2b4c28e65352854c4f",
+        "92919f5ffa1e3cba25c4d7fb97790c2fdfae4e32f67494b3374941290e05abda",
+        "677bf4a4e80ac75ed09cb5dcdc581a1e3db9bcfcfab9c7614b623810e87e1dd7",
+        "65ee22d7b3c3c301964e299ad1f508fa73a4a2a1f3a064a99c18f79c8d4c224e",
+        "22f0a38d23668fcda5610bc42bd6e7a61046e562ba4940863544c46fd0c50229",
+        "b913e337ef3637b20441ae0e8811d3348e8446219c0a2c99d16b7d1c0ae3bc8d",
+        "1644a60705bc39f59680ac799ff14b4df595716b75a3f381de1dcb9abec008a7"
+      ]
     },
     {
       "title": "Зимовье зверей",
       "source_url": "https://telegra.ph/Zimove-zverej-09-03",
       "content_hash": "6f73a60a3c475c44d3eb64874bd9d044dd45ed462c78aecffece54df3f4a7861",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/zimove-zverey-6f73a60a3c.html"
+      "html_sha256": "3063da9e53bd63a49859d8034524dc444f48863bd61f94ab381c8916d2ad7560",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/zimove-zverey-6f73a60a3c.html",
+      "image_count": 6,
+      "expected_image_count": 6,
+      "image_sha256s": [
+        "83691d3f94ee59dbbe793a753d7e04df0c0d10ce4761f6fcbf9222eb7dd027a1",
+        "f6342a946c6c24ffc06bf24776a1afc3b2e9f1de6f8016cc0a6552961c1250b5",
+        "603666efb43b4bba14acf7b9f28bcdda0e2873b4deb093bdb6b143abc0839146",
+        "c5239111f6034ebd2d9f3a0646a628ae3703c3a93289e3032c27638998f979c8",
+        "4d1f34745340031b1f2660274f7d4c23a73d348c536b5c54f9813995053b12a5",
+        "9952cdc4c237de2f35499a4caef71434e17487ff30a939593e1c74c3d17c9953"
+      ]
     },
     {
       "title": "Дядя Фёдор, пёс и кот - продолжение 11.",
       "source_url": "https://telegra.ph/Dyadya-Fyodor-pyos-i-kot---prodolzhenie-11-09-09",
       "content_hash": "b29d87b1c5276f6a17d59e9469bbcc742f11cbd272cd8b8d11e435296796beaf",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/dyadya-fyodor-pyos-i-kot---prodolzhenie-11-b29d87b1c5.html"
+      "html_sha256": "4098b954f2cabba082085c80839ecbd24f11f5bea856f10e3ea05fde98ae2d89",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/dyadya-fyodor-pyos-i-kot---prodolzhenie-11-b29d87b1c5.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "437b2f5ac6ee973b127ec945a8eadc788163dc301b8f177184a0e17f3e69f888"
+      ]
     },
     {
       "title": "Терёшечка",
       "source_url": "https://telegra.ph/Teryoshechka-09-09",
       "content_hash": "19d02c352379e7ebb6c821d12aab0beca6f5a607a52b788a601743ceac9a45e2",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/teryoshechka-19d02c3523.html"
+      "html_sha256": "1f23b9e06b05857d151b2f2bbaf44da8329c6f38fe082ba9a6ffa6cd9f8d10c1",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/teryoshechka-19d02c3523.html",
+      "image_count": 14,
+      "expected_image_count": 14,
+      "image_sha256s": [
+        "bf24c519c4d44a2eb120042b9237259c7fe0ad77474d1100e54b35b15ad05c7b",
+        "c5d5564096df86ac720b13c2cbabead62b0dd54d59fe4062a9b70fb57309f366",
+        "c9bd989a1b900aec8696cdffd2013fb19fcb629d9d60b6e385b6c34b2b349419",
+        "68d9b0ef4b5c873cfc1a7847bb511c343f6aee880b19d36a1912a6f5f274eda4",
+        "29aad5989a5e7164ffa709c00554dcf5b462606a74378f29fd6d919bfd3c1191",
+        "8ad82068c3cb4d6a2323eae8e81b41556fed41a8558ecc5c57f82c3fe6050181",
+        "8284efa2323a66a8047706bb17aab3e42985677feabe72f56bdebb52340b8ed2",
+        "5853cb4d42f51f68cf246036a60c8b20b904fff360960d4762d9b02726404114",
+        "4da510277f78dc739276a19eec460a5db053dc06ade2589ccf9f8c4501cfab2d",
+        "cf585952cd1636e243c6fe860d71828afb8de7049f6209b00099e75c1b322ce2",
+        "979e7d026c7228d9d171b17188d8b59085f9279a6870d6e8b916e6d1422e622f",
+        "c93fca9d27364c1e3ebec4505051ddd985b1730247dbe5de6ca67422a2898903",
+        "eb613dd032f540a99bd8f70d89c569cfe6a3af8c520be9159e3962770e24b5d4",
+        "6650b555fd5bc0b9638fcb2a3194d68d186acfb1c1d2201e0fc8503f82b38aec"
+      ]
     },
     {
       "title": "Сказка о попе и работнике его Балде",
       "source_url": "https://telegra.ph/Skazka-o-pope-i-rabotnike-ego-Balde-09-09",
       "content_hash": "ce0ac2a1ad8d93ff57eac7bdf9c9cf15d547ccb7203a0def136c635cbf244df8",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/skazka-o-pope-i-rabotnike-ego-balde-ce0ac2a1ad.html"
+      "html_sha256": "1e8f413280ac702a8ad2d2b3f12343eadd368d8a8628981cab169184860dcad7",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/skazka-o-pope-i-rabotnike-ego-balde-ce0ac2a1ad.html",
+      "image_count": 5,
+      "expected_image_count": 5,
+      "image_sha256s": [
+        "5fb50845a4b111cce3ac7b733cbb33eaf496026387eaff6fafa03c016108e279",
+        "9d5f80125f4699a6c9113fde71d53ddad5dcf7212ae12ae69b4a91d08831d575",
+        "63037c79df6ff633d2fd011fdcdb8500c934eae45a08126e4eab02fbe631c3ed",
+        "87ef6b54427e294961a640a607f022f15a9bf0e1704556ef2871fb863cd8f2fc",
+        "bde41653548c6b8a5c1fe37e4707c4ca09f168b66142432199e91e63a09ff5c6"
+      ]
     },
     {
       "title": "Коза-дереза",
       "source_url": "https://telegra.ph/Koza-dereza-09-09",
       "content_hash": "2b0047d38a08775554004a914d3db7a1c36ffb22eaf09bc8bf71c90b466a73f1",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/koza-dereza-2b0047d38a.html"
+      "html_sha256": "10519a1d7eea5dbfe167a37c1d2e64926994b262958380acee59732ae0dc2618",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/koza-dereza-2b0047d38a.html",
+      "image_count": 11,
+      "expected_image_count": 11,
+      "image_sha256s": [
+        "8ae1ab7e0483bf587a10ea0b4bd2e3207b55e2c9e72cae5b9d2aec9b8f2ac744",
+        "5523d70eaaddef8f5d923ada54f11a9be25f809e408a9846448ff611497d6d87",
+        "59e47fe59f2b3185380122db9d9c732ace1b994bce403c8c169f334cd7075f4d",
+        "87d38cbc37fe667957fd7b36ffb3c5c806682766cf8b69299d493edb2ef7a14a",
+        "c50ad7d01d8ec9203852937113911866276190d55dde978a2e3df63d4058153c",
+        "018ca3bff880c0c33cc39f6128847c53f595ab12e4712409899fc6fd0478b19c",
+        "ac1fd0563f37e15eb8c5bc55e6a408b8dbab190564262eae2885d2fc7cbff618",
+        "f03831dfdf810bb3690964427bf6ed5f6d4cdf90ab922e08c56e4f90de8f3be6",
+        "535ea3beae34e258dfb2ccf1d2fa5de4633435d04feb612dac9f5224e92333c9",
+        "ba258ba6594b44035b336f9eacffbd40de059f395a9cb9d2779ed9930bc24083",
+        "ff6bbf3216a8a56c500e9fd9ebc7e8f0444620b1fc8b0f05c74824c7a87bfbb7"
+      ]
     },
     {
       "title": "Домовёнок Кузя - продолжение -8.",
       "source_url": "https://telegra.ph/Domovyonok-Kuzya---prodolzhenie--8-09-09",
       "content_hash": "86e65d4b93a88cdad316aabc0819078aecd77fe386156b93e6326a47f6ca95e3",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/domovyonok-kuzya---prodolzhenie--8-86e65d4b93.html"
+      "html_sha256": "0d8bb3f5860bb181553646559d5499e9be9f1bad3a09c781d0d438bd63966d77",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/domovyonok-kuzya---prodolzhenie--8-86e65d4b93.html",
+      "image_count": 6,
+      "expected_image_count": 6,
+      "image_sha256s": [
+        "a1a0193dfb26794a5642f27c04425a9a1e6ffbd1f3cc17945751176c7f3c385c",
+        "4375892df353db766b4ea3e53163ce72f4e1c4a55b34008506c7a516c4f76d7a",
+        "e6699e6493eea7af8a64aef7c0b068c07b5e929b713cd2b536a9a0cd443f1358",
+        "9aa1d66d2e3e18f878d34b7a227e0284ef4459f376961b3802c91af1f6ee571f",
+        "60a1fa4d2cfcc0d9f698f0a219eec03d4dd236fe2bf66f2a5b9d14969c67bb86",
+        "fb1b305fba55fedb9b51a6eb97da59b538b6a258db01f3f038f95be4338160d5"
+      ]
     },
     {
       "title": "Сказка о потерянном времени",
       "source_url": "https://telegra.ph/Skazka-o-poteryannom-vremeni-09-09-2",
       "content_hash": "71c30751ec090f0fe2c579e6c103ceac9fe085bd1e9d7988812a8fd666958f1e",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/skazka-o-poteryannom-vremeni-71c30751ec.html"
+      "html_sha256": "172a6e5ca16134154c942beba4524a6b4aba73e0006d5d3f9a72ea792053af7a",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/skazka-o-poteryannom-vremeni-71c30751ec.html",
+      "image_count": 14,
+      "expected_image_count": 14,
+      "image_sha256s": [
+        "cc93f432d937477bb0b0f156dcf7376d745afd27e7cc37b72d9968e61dcf4193",
+        "dcae19ceab3fc143f5b6a3d2d6f34618bbb87d0759f684db3eecfcc17b627dce",
+        "685d38fe8b6d03338c440daca25aefa71b0c80b8717c482b1ac412ef9f62ff67",
+        "ae4c7c60a9a3d33f3275a7ae9b13269163ab68c622b4a1e3608ba4468fb4c4d6",
+        "cfc75b57da06294f3aa419f5e9c061055f8e6a44bf0c92de2c59e6c8e55e9b8c",
+        "17a8c6b8287624ee01600f278dc6b36e7067ac76b23ac15691345e15062f99a9",
+        "c53d98c7c77040efdcaaa264e19ce6a2580a33d4c0f5f9317b7fc8fb40a9ac44",
+        "7d4b446647beef8bf534cbe0db66d3142876fbabfc34775e3c388c8878822762",
+        "1d0dbaa8a6d9bc826f04566c9133696f992d9648d2a81aaccb5e6cb40ac8a56c",
+        "646ac1f23a9ef76c6755dd1d80cc8f846f54f560b71c816af386efa71f45631e",
+        "4e365682a8f2ef99497989e2b5e4c80c6dae898b1e0e3c7abedee912c0f0624e",
+        "281856b04a6c868ae4998c543fe97c5925a782c126732cbc54042632a849d632",
+        "ad55e1800f57a738b224dba599d83cbb21393f35d210d9802b3c471085e5583c",
+        "866d1273c0ff8a99c80aa0a9a45c507635c5e9e563e7201380160dbe6374cc9a"
+      ]
     },
     {
       "title": "Сказка о молодильных яблоках и живой воде",
       "source_url": "https://telegra.ph/Skazka-o-molodilnyh-yablokah-i-zhivoj-vode-09-09",
       "content_hash": "a7fb10862b744ffd36a95ea73ec478b1353a964667a8270d5bd37411be6794fa",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/skazka-o-molodilnykh-yablokakh-i-zhivoy-vode-a7fb10862b.html"
+      "html_sha256": "9bff5e9935f10eb94aaed5c495b5c48631dd9aa2dba8ede3651341dfc6f93b3c",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/skazka-o-molodilnykh-yablokakh-i-zhivoy-vode-a7fb10862b.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "021343d4bd1d7d2a0211d829feee77440dc74264a81ae9579e41b8a79c01c1e9"
+      ]
     },
     {
       "title": "Дядя Фёдор, пёс и кот - продолжение 12.",
       "source_url": "https://telegra.ph/Dyadya-Fyodor-pyos-i-kot---prodolzhenie-12-09-09",
       "content_hash": "1c9a8f3d50365303706561cbfb473ac2b9103e07a01947afe2e27ec7beeb6a6a",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/dyadya-fyodor-pyos-i-kot---prodolzhenie-12-1c9a8f3d50.html"
+      "html_sha256": "2ec34f9a3f1da5b0be7eecc3194997adb3e0865a5962e358ab6ee9ba42d56136",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/dyadya-fyodor-pyos-i-kot---prodolzhenie-12-1c9a8f3d50.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "424e428fcb82f5415bfdbe56457c9ca7a92d76fd684c1537cfbeb53a543fd882"
+      ]
     },
     {
       "title": "Колобок идет по следу",
       "source_url": "https://telegra.ph/Kolobok-idet-po-sledu-09-09",
       "content_hash": "8b4525106f009eb72cd328bc411e3e465ae53badad94c5dae4a014e3470b7ee8",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/kolobok-idet-po-sledu-8b4525106f.html"
+      "html_sha256": "32b4d62c3029e470dfb231f65abfb23885299035189468fe4415c73cf36fc077",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/kolobok-idet-po-sledu-8b4525106f.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "0c47170540712cb2336ae265f6de33e90032c0bfaded34cef48474d6f1039f53"
+      ]
     },
     {
       "title": "Винни-Пух и все-все-все. Продолжение 1.",
       "source_url": "https://telegra.ph/Vinni-Puh-i-vse-vse-vse-Prodolzhenie-1-09-09",
       "content_hash": "cb5d6035fd14a33ef6550e1519c7a96cf1cf76f6d87e3fdb8d03b365c12276d5",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/vinni-pukh-i-vse-vse-vse-prodolzhenie-1-cb5d6035fd.html"
+      "html_sha256": "c0ddaeca121d512c2317ee881312a89be9b00167aa5e85b35da44752adaeb8a5",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/vinni-pukh-i-vse-vse-vse-prodolzhenie-1-cb5d6035fd.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "d2fed1dbfe0566177bd035f586fcd489a6ab0abff97b58733ef38a77914b9a24"
+      ]
     },
     {
       "title": "Рукавичка",
       "source_url": "https://telegra.ph/Rukavichka-09-20",
       "content_hash": "df502a8800b5d2cc3e7b0bf74ad42677df410c47f459dde3cefbed140773c0a8",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/rukavichka-df502a8800.html"
+      "html_sha256": "4b84b5a8e383921a9fd5e484db259a57da201147722044832b511361751f560f",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/rukavichka-df502a8800.html",
+      "image_count": 8,
+      "expected_image_count": 8,
+      "image_sha256s": [
+        "4dd829aa702dde32c8476f3277b655bedc374a75de0fc0a14698da71698bc394",
+        "c88a2d35699004bc42c5dd986978b20143e3d10bd634721e149669e81b5e5ba5",
+        "5e3b989b337c92847e5227dbac07f7c010c3cfe54be7cb4226d16807ec77b275",
+        "09377444f5ece910f8b82a674c2b873428e83d8ae4b2908d9e7f623febda834c",
+        "1b2ebc57438acfcb5f2933d8c745d6337ba98e8e3af7aac1e31316cb35421c38",
+        "8ac4b2780b6c15dbc181adae57a1c214c5639b31c566ccb4f41f8fcf5d5ac0fd",
+        "8cc005de73d45269ecaa6ee0df76574c5fa1b14c1cc8e804d8c41820f7dedfb9",
+        "6ee891c09300253a15647554559f46c1b83ec272f74999ba0bd4eb4179c0bbea"
+      ]
     },
     {
       "title": "Домовёнок Кузя - продолжение -9.",
       "source_url": "https://telegra.ph/Domovyonok-Kuzya---prodolzhenie--9-09-20",
       "content_hash": "ab77f756b9951f2af33898dea3a13101210022c9930dd8955e4aabc00353fff7",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/domovyonok-kuzya---prodolzhenie--9-ab77f756b9.html"
+      "html_sha256": "86ad0b939da9c6006847278764ee77f914996e6ac2abe780236331325226683c",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/domovyonok-kuzya---prodolzhenie--9-ab77f756b9.html",
+      "image_count": 4,
+      "expected_image_count": 4,
+      "image_sha256s": [
+        "09735e1e628b0b7c46d0eaf105c4b92d7486676b0d83f51e17ed85a5fb089d5f",
+        "2bce8c2c60ae307ee99487e0c798b8824b080e869ce391a246c88ab98428c126",
+        "8b1521581af5449a08a8f78155e9f2b310851206b3c917f037e7c52090549e49",
+        "a920abaefec527cc3640511106e655348182020f32a83aacfb549287d07bfdc9"
+      ]
     },
     {
       "title": "Телёнок",
       "source_url": "https://telegra.ph/Telyonok-09-20",
       "content_hash": "773611c0ae7fe6160b417a02b816a95b351e37fe89538f863631e151c953f9ae",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/telyonok-773611c0ae.html"
+      "html_sha256": "3d6209a87bfa292702295748ca9d03e922506149ddf5195a7ff7289461323689",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/telyonok-773611c0ae.html",
+      "image_count": 8,
+      "expected_image_count": 8,
+      "image_sha256s": [
+        "f335e0ececa2902b05f2928ab5c47c1ac5a59dcb25545062088661be5c09ef7e",
+        "327c00173c3858ce3712b5fdb9e4ad6429c3c9d279065f36bf7fd79a6ad965a7",
+        "c19d432e122bcb9e8dd65782fb1476bfd57482e9289e2a61559dfdef3c7372eb",
+        "d57af3aeb19315cfcc78614dc7b715ef3323db04855ec45569fbc51e1e153643",
+        "e3480e7eeaa67373374e0ccfa71bb28d611fff3e85d8d7d4b34eaaa6e3d52dd9",
+        "e36553973fa685fe719c75eb2a0b9ed726633a5cb2ffd776f4dc32f540de326f",
+        "98a6bc1cda0a9f507ad2baa9d712661a973dbbc5c7122c988202a1ee6dde2b9b",
+        "ab0f7f14b8296f138a64ae44e66b07a7dda6678db72b1e254e3ca15e35849c8e"
+      ]
     },
     {
       "title": "Винни-Пух и все-все-все. Продолжение 2.",
       "source_url": "https://telegra.ph/Vinni-Puh-i-vse-vse-vse-Prodolzhenie-2-09-20",
       "content_hash": "be3c9f8b678ba4bfd71450841b38af251ca593ded70018cd611decccbdb51c50",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/vinni-pukh-i-vse-vse-vse-prodolzhenie-2-be3c9f8b67.html"
+      "html_sha256": "a6083b68d228ff6f2eb6d5afaf0cf7fa17a6b13cbf3689b0324fa49181471111",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/vinni-pukh-i-vse-vse-vse-prodolzhenie-2-be3c9f8b67.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "a46eaedda4492ea86eba5550d0a5bbe38835b5726903981bd146388641a36a04"
+      ]
     },
     {
       "title": "Конёк-горбунок",
       "source_url": "https://telegra.ph/Konyok-gorbunok-09-20",
       "content_hash": "f707e01053f5110d641642a4bcc6aef2b8b0eb77b8c7565cc221dc764f26f855",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/konyok-gorbunok-f707e01053.html"
+      "html_sha256": "e6ab27327ba862e3b529a66f2f1633a4d55fc28d233b2b823435dc4b2c312e45",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/konyok-gorbunok-f707e01053.html",
+      "image_count": 7,
+      "expected_image_count": 7,
+      "image_sha256s": [
+        "f56b00a538da26123d744e2ea90cc0e738e50e4c0f5e0954b98e0bf0869355d7",
+        "e066d6cb433337af2e6b8cc8be74bb3aefff8eec2ae36d052be4fb64b8cccc0c",
+        "27f89f4156ca6b5094a4bac8fa60805b6c2c7816bfd1e53cd30ae603b64d477a",
+        "29974f8451af5b717dc2cb14287dfddd28ac851ac844aa6b8c35f1a14cd83379",
+        "270dca319f3aad1d0533b6bac7744998c999d9b63bebc0bd024dda00a8a28ca2",
+        "5328b8632bd77c9e862d8424317b01957a0cbc2801e2db8b0edecce787f73a01",
+        "8f557cff334a805b8fb9ce814aa85141e2d8956a263d08ce85dcfea078ca5404"
+      ]
     },
     {
       "title": "Колобок идет по следу - продолжение.",
@@ -310,55 +500,163 @@
       "title": "Кто сказал мяу.",
       "source_url": "https://telegra.ph/Kto-skazal-myau-09-24",
       "content_hash": "63cd93aaee67c0862eaf44cee5aa720114503dd0e04409c0838609231213fb05",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/kto-skazal-myau-63cd93aaee.html"
+      "html_sha256": "fffabc0c68fc4822abe8e72a14376f1effc20412760d6c19090016f4d703cb5a",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/kto-skazal-myau-63cd93aaee.html",
+      "image_count": 29,
+      "expected_image_count": 29,
+      "image_sha256s": [
+        "ca2db2fbd4eee0f663aa14743ef43fd5c01ea3293d36091e89c30f184760a095",
+        "33e93b622212d46af4d0c1fec6e392e4536c3eee7650853f51c2ecc047072f83",
+        "df57fb43b725a5a7b87834aa300f0b129a7c7f4dd4f6c77de87ca64f3eafcb4e",
+        "792899769c1543b00529dc8e7d9f67530694876f2455fa5e1cb462f4f8ad6444",
+        "7a7ed41655e1afd59ee857ad14190e5785b045d7fa4e093eac6299a2038337f5",
+        "62cfa5d6dcf25800acffa319ded879d5ae219af04ff347b4ab501cc0c2c105fa",
+        "80751a10a73e0379424dbdc1777bc37d6baec55e487757e1d939eef5a0c2eb98",
+        "7715803106a72084112ee9797ee664d787d65331c0aa7564b5869540f0194ef8",
+        "2cb1ba997446e6fb8b50494cda1b32bb479479f68a872f15109550d2ba652b0c",
+        "dce1442c5f21cbeda272fced27bd823558fd6893bc0131af7bd2a9a6201a4edc",
+        "e97ce9c209c88009f75de0d6bc6d7ba7a5b162091b148480b062d0e6a4562610",
+        "a1e1155d371a0ca20563965e528b303483ebabb13e390c4eea85cf9382ab6763",
+        "0eaf89092e0b39734da4930e7c754756a6404840be880a1bb7dfd0eee2e7fc12",
+        "d586a0aa6a06b9eebcd937bb8da0f313828705ae3b7c66846f040daf38d6820e",
+        "df7d68760bd20dc60759e97fae5c19bc5325deea4f55758237654e70b4e96c36",
+        "5af9a7f4df888c0a092676abbb853b6922baa7c81bc4a45b25e53c5448ceebdd",
+        "900f711c25515085e2da9d8104d1e3ec11e3aab63354380c9259aa715ded43e3",
+        "56217b77505d3b41fc91dbecc013b919b9af598fe5abd33f7c1623cc220d1354",
+        "ffdf97bc5f4c513b7fce86f0b3aa535b3e7e5625ff9f198f9a2d4d7ca9d6e87a",
+        "77b49adcdb96f3acf8ffbc6f1b84d5f09e8b8073a50fe356afad50746b25e520",
+        "61ea689313b9beb62fd4f97ba9c8d015c595def648b9d02abaf2e3f1f272c10f",
+        "7e4572e528d281c0d7471820e43f583aa3b3ad8fc052de255f91e3bcc2534c26",
+        "189ca2afdc671b8f31c1c8e8a7f5ee8ff21d96abc9e3719b6c98e43fb3171acc",
+        "69f865edf1485f0c1472cb0542043008e974d4e071e56eb29092602b088e1cd3",
+        "ca3815f492f6b2aa46f04d22a65883e7b96e27c59dc6f933b67675891e167cc4",
+        "810d5fecdec6cb8d1d322bdb0aabeb597becf243edce1472523961e4ffe3181e",
+        "f52771dbc3718e39f74a668eaa494c944a26d5687d0f371b20314971df85839d",
+        "83c1e790c3db30b221d0cf80c9de993d9288a6fe1f274141886ea7d1a00bb5e4",
+        "c6529c0c6c114fa66c566646426c33edecff04017180e3c1f17f03e67ddf0bd8"
+      ]
     },
     {
       "title": "Дядя Федор, пес и кот и политика",
       "source_url": "https://telegra.ph/Dyadya-Fedor-pes-i-kot-i-politika-09-24",
       "content_hash": "ce028708f234f1a74f89139f5ea6da53f627cd3506c90e8ae7d0501d7d271eed",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/dyadya-fedor-pes-i-kot-i-politika-ce028708f2.html"
+      "html_sha256": "c688ecfa62891d9344133e9453d6ff49bfe94a0d1d4bd9a409d53eb7f223c2ee",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/dyadya-fedor-pes-i-kot-i-politika-ce028708f2.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "74dc9e8315d739615052bff06c06442632ef1b10d950c416cfb2a1fa6c76eaa0"
+      ]
     },
     {
       "title": "Домовёнок Кузя - продолжение -10.",
       "source_url": "https://telegra.ph/Domovyonok-Kuzya---prodolzhenie--10-09-24",
       "content_hash": "b559b6a261f5b945220c927b7b476db65aaafc33f593a3a3e74c72dddb6d8ab6",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/domovyonok-kuzya---prodolzhenie--10-b559b6a261.html"
+      "html_sha256": "8357d0a47b45fd5063b14083091c7f689ecd8a84b9284f20e9ea098859238d2e",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/domovyonok-kuzya---prodolzhenie--10-b559b6a261.html",
+      "image_count": 5,
+      "expected_image_count": 5,
+      "image_sha256s": [
+        "c6c5cfe5f84509471f3cd27978dd9cd249c4d5557c06701f77adb8b0c44c345b",
+        "06ae6ff56b17fd4fe7e4451810e6121ba6e33745b9e2cd800d8a624be5716da7",
+        "31cc1e95c2a62747d10bfba51fedea9a22811c3d676fdef2b8bb7590a2255ae9",
+        "aeb16445a040fe1146c04bdaebacdb9ebd6b01103ffc7a993e52f36e4eb19674",
+        "4542f9e5fc1ce1c1a242bde0d0b33654b38696f145fb23f82ac7d06021e34016"
+      ]
     },
     {
       "title": "Два клена",
       "source_url": "https://telegra.ph/Dva-klena-09-25",
       "content_hash": "a59a88b460c41784ec93d7510356fc9f3afd56e0c05fc3a1a6272ae39a264fd4",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/dva-klena-a59a88b460.html"
+      "html_sha256": "8b73216303ff793a7843e21f01bff77124f998c89fda1407069cd6367787a72f",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/dva-klena-a59a88b460.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "818f0d95cab15e132a116929c4d5b28329424ed4121da183c1285e0124516d13"
+      ]
     },
     {
       "title": "Три брата",
       "source_url": "https://telegra.ph/Tri-brata-09-25",
       "content_hash": "580e691d8dbc61fffc1150943b0af057bae5108b004bc95be704ff7125eb20c2",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/tri-brata-580e691d8d.html"
+      "html_sha256": "c7ecb0c75fbdb3524557ca2b0cac5651d7f0e06d49727e6273982aa446b5338d",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/tri-brata-580e691d8d.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "423c3e1affee7b3f798752716bc0a4c4883b14320eb1fde11127e45339c05a66"
+      ]
     },
     {
       "title": "Конёк-горбунок - продолжение.",
       "source_url": "https://telegra.ph/Konyok-gorbunok---prodolzhenie-09-25",
       "content_hash": "adaf5c5b563dbcda450a4188c428eaefc1a62c482daa02b4b2e3d09e711efc47",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/konyok-gorbunok---prodolzhenie-adaf5c5b56.html"
+      "html_sha256": "58442296fe2cbc10cbc9b90d22fc602dcc55e8597ef627b84743331503cf24e7",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/konyok-gorbunok---prodolzhenie-adaf5c5b56.html",
+      "image_count": 5,
+      "expected_image_count": 5,
+      "image_sha256s": [
+        "84cfe5bd0e4ea9e226336adcafdf12e6eebee33b41f99fe182f815e09aee63db",
+        "1d6c61de8a155bb4cf33f71b190c21d6ba42e64862b99fa5039d1ff56a0fc73e",
+        "ff5c7bd709e0b7d5f631761c874d72db0914cdae4dc7dd28a53242c2862dc91a",
+        "a2b76ce8773a2be993705fed33c539fd2ec8b0214add136e1bb3daae76e3878e",
+        "4b435750c93791f41977d1ea8fd57af65e098a60e96f47e1d4408a3630eeea75"
+      ]
     },
     {
       "title": "Сказка о глупом мышонке",
       "source_url": "https://telegra.ph/Skazka-o-glupom-myshonke-09-25",
       "content_hash": "8f0b1d1afa4e6c74160b5a02deed65f79f20e024711632e81afc35b7093c3011",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/skazka-o-glupom-myshonke-8f0b1d1afa.html"
+      "html_sha256": "09d8ccde8beff0efefde82039cae6b195c63b87b3358bebba4491b33a971d1ac",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/skazka-o-glupom-myshonke-8f0b1d1afa.html",
+      "image_count": 9,
+      "expected_image_count": 9,
+      "image_sha256s": [
+        "034767f31ee279d6bd06992f18fd8ef48bafa48c64963a47ec2b8aaa5cecc057",
+        "91cc8422725b59f9f1fc7a3f681761e2b416edd35873f112682d6616670a10db",
+        "b92dd9e7e496a8e8b45f960c57151471c48491a2e92afcaab7e6a6be257400e6",
+        "f200467b7377b0530b2277f9bc12619f21816e36e7338c335f9f619bd0cab047",
+        "98b49448dbd66f1093e24892a06be499e125b8e6265c2c4aadd0acaf97c9b80a",
+        "0c59212063a4537a9d74bf4b74a910a6c37606700aad0fd8229586010b5287da",
+        "852b1df5bcd161acd26994f7e073bb1c037b13248651b6c181dd790f54a77339",
+        "f09d7df671f0cc8eed194bb6fb65405a30b2426eb7d6de4050e861ea500694e1",
+        "71c6ffd2521ed1fdc95b7f8fef398803826816fe0a8d9146fdb1716cfec840c8"
+      ]
     },
     {
       "title": "Храбрый портной",
       "source_url": "https://telegra.ph/Hrabryj-portnoj-09-25",
       "content_hash": "38fbef7f8b2e433a7a053c342030f667ca4839ec1edb0c714bf3a8e81274c129",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/khrabryy-portnoy-38fbef7f8b.html"
+      "html_sha256": "d95c1387c3cbad57246d082e4fd4078062cc4e9931e1b08325cd39523a8c5b42",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/khrabryy-portnoy-38fbef7f8b.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "46135338ddd4bace924c3bd1273092d2f1929bd15719948fd1bcc2413b8a60a3"
+      ]
     },
     {
       "title": "Лисичка со скалочкой",
       "source_url": "https://telegra.ph/Lisichka-so-skalochkoj-09-25",
       "content_hash": "06a1e16a4976f5b207049bc326dd4f54c9a48aacd469ed974ac499f231b1f508",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/lisichka-so-skalochkoy-06a1e16a49.html"
+      "html_sha256": "9f20fe76bc209b238286a4c10e3116ccc8afbc9962e0050a474897ce9686ebc6",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/lisichka-so-skalochkoy-06a1e16a49.html",
+      "image_count": 11,
+      "expected_image_count": 11,
+      "image_sha256s": [
+        "ccf272ec0803891761c6b5a0a0cb9a58aac7386a85f7efd04dcb77cca8b4c28d",
+        "9967f9459b83a33129bad6446e6856ddc96f55e9abf2593aa88683f98cc120d9",
+        "cf3b1ce276d95eb98f43396e357ea9ad9bed92b741a080852dcd8033e4275087",
+        "1cb386239c593b9ffc5d48418b74145c9c9cb23ba2551553663b498dd01bbf53",
+        "0db80c7063eee8413ac902327cad7afae20228247290373d12b88e139899c50a",
+        "e2a672470c572202d2ee4274d79035970e94c9fe755a2bf36cf2112f054f7e7c",
+        "28c5edb360d63c1c7cb76b61347871818d1f025a797c974d78d7c8736264c398",
+        "00557feb79b9d2c0a6901642b4368c7d91a4964c43415d5490654164ee0cc09b",
+        "2b018076e28d2414abc47d319f19a215f3260bfde896becf43914884c19aec3c",
+        "65c3eacb67ba29e1427bde5837f305442b6163dce939f4d1774a0fa7fad97cc7",
+        "ffa8d5063548e5893c194a3de51a54c1d6e0074df797e14f22ef9ddf8ae51e16"
+      ]
     },
     {
       "title": "Колобок идет по следу - продолжение 2.",
@@ -370,25 +668,69 @@
       "title": "Два клена - продолжение.",
       "source_url": "https://telegra.ph/Dva-klena---prodolzhenie-09-25",
       "content_hash": "b8cabea40d6953b5b98a7c046ab135b63022c0162f291a1cdadfedb328fe8fea",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/dva-klena---prodolzhenie-b8cabea40d.html"
+      "html_sha256": "5604d8a2646c809b0767f21b38c11b7ec2272f15c37c4e9c675a98b3434c7d57",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/dva-klena---prodolzhenie-b8cabea40d.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "f8fe210fdcc7a8f861837914a82f55679a7a80314fa8d1d03e5309d3e3006438"
+      ]
     },
     {
       "title": "Два клена - продолжение 2.",
       "source_url": "https://telegra.ph/Dva-klena---prodolzhenie-10-04",
       "content_hash": "3df15cf6776280745f937c1dfb9f1bd1c0f471d9caec4984043ca3c5eacf4e08",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/dva-klena---prodolzhenie-2-3df15cf677.html"
+      "html_sha256": "7af03aca44e928b5ecc0f4df4df72bd573b663fa3f3d0dadde0792d3762fb324",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/dva-klena---prodolzhenie-2-3df15cf677.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "07afcaf887f4a0881edff5bdf85d6fe499c40188353b300ee326d78697b9d16f"
+      ]
     },
     {
       "title": "Домовёнок Кузя - продолжение -11.",
       "source_url": "https://telegra.ph/Domovyonok-Kuzya---prodolzhenie--10-10-04",
       "content_hash": "59c719a078584b068e58c151c9241a2d6d5efe1451ac2aea4d5cf86abff07906",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/domovyonok-kuzya---prodolzhenie--11-59c719a078.html"
+      "html_sha256": "b9867f223127c222401eea35633257f8bcf03dd9399ed7313cf1a3fe6daa60ed",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/domovyonok-kuzya---prodolzhenie--11-59c719a078.html",
+      "image_count": 8,
+      "expected_image_count": 8,
+      "image_sha256s": [
+        "def6646398f6edcc37007481d02112f501c2572dd2de2b5699b51f6af09477b0",
+        "ea717b5f6233c050289a0882f7614d26539d185e0f9b2b34818158241d41c097",
+        "0e8a75c9729534b30f0037576b5591de7b24145bc7cf4138dd1ac9a5a4a22351",
+        "2d93713032eb2fad47f06fd36d73cb6eb4ef26e23adf5b31553ae7f2da9ba41e",
+        "38a0120834f903762f51f72abd9cb55ac67de5e349b77f44ac30df9f4ed64adc",
+        "dd2f77ca8a51ffc6b1ce9124d1269a1ccebe7dbf23da98aab92bc679a20d21da",
+        "594e53c0879345aac737b6cab1d594897978b6d9c212df13e2ed5ba026c042f7",
+        "1396c4bb7ca9761856e806f5eaf58375c0a98d029e9abea5b499b3fa4f0976aa"
+      ]
     },
     {
       "title": "Кот и лиса",
       "source_url": "https://telegra.ph/Kot-i-lisa-10-04",
       "content_hash": "189f4eeafd5e7efc025886092e98f8addb10a5b03c10ef8f47ec32679dfd9512",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/kot-i-lisa-189f4eeafd.html"
+      "html_sha256": "efda16499ae7dc8adcef0e915bcb7f4185353e71d6f604dbbd146cbfc4a2107d",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/kot-i-lisa-189f4eeafd.html",
+      "image_count": 14,
+      "expected_image_count": 14,
+      "image_sha256s": [
+        "3c05e6dd701061cd82f748dddd1933f3916ba4e7e78520d8be35eb48a9c220c2",
+        "a0cf588ddc3e3f3704079c18a5062d5dfe39018bcae95164cb876a144d5a97c5",
+        "1f4b90bb45169f395f8ced1ef72c703614087bd4ceb23a3e4a614d0647244c7b",
+        "5b1d3686d64f0b5fe0724b4ce38e03ee600744e31dc0526698499a247b2ba9b0",
+        "7a14c3c38b76442394b1090718f70889769c50500b42aeba5f39e608b68b7410",
+        "d572e9a089d22fa49a2fa5edfed45f0b6c40e5b02841ea46082f921ffc835835",
+        "6d5fc8b7d9630f0b53a7092c100768acdc6cc75c44a662c16690a189e1e55791",
+        "4f53b2fb2358cb6f3a39cd6427062bf1810419c3030baab78ebe844d40e8ac82",
+        "65aeaf43f8a14b361efb074810472cf4fe696aac3a5d6edbd7f9a9dacc859b5a",
+        "0d1a618337da6cefdbfd30454f49476dc6629a035a1b7a38b789593091b0c703",
+        "694cde9e63c3529ec5c0f90f911ae451dbcd3311b6b441a40e2e7c0ec84fcf6d",
+        "2e048dda28905572b149fab836ed93084764e7bd9970f3beed726d585738d094",
+        "52e5e9e62fd6ca409aebfeebc0dc1dc4c7804c97002f9ba5cc7751a92107686f",
+        "9f58967cf1df1aca11eb424661f34a5ca3f87f027976d0bf3fea0498254b9db0"
+      ]
     },
     {
       "title": "Следствие ведут Колобки. Следствие третье.                                                                ОГРАБЛЕНИЕ ТРЕТЬЯКОВСКОЙ ГАЛЕРЕИ",
@@ -400,85 +742,219 @@
       "title": "Конёк-горбунок. Часть 2.  Скоро сказка сказывается, а не скоро дело делается.",
       "source_url": "https://telegra.ph/Konyok-gorbunok-CHast-2-Skoro-skazka-skazyvaetsya-a-ne-skoro-delo-delaetsya-10-04",
       "content_hash": "8fac88c5a55499f378e5806cd39a0e6a6bff6a09e4676f589f91b4c32a6ba732",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/konyok-gorbunok-chast-2-skoro-skazka-skazyvaetsya-a-ne-skoro-delo-delaetsya-8fac88c5a5.html"
+      "html_sha256": "289717395c3ab04a9c635f977b774485fc7ef21b63ce3a2f16b0f6cd64fb4a22",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/konyok-gorbunok-chast-2-skoro-skazka-skazyvaetsya-a-ne-skoro-delo-delaetsya-8fac88c5a5.html",
+      "image_count": 8,
+      "expected_image_count": 8,
+      "image_sha256s": [
+        "7e4750032ddf35c197c82f87afce922056bee071adbb321ed8db1e8c1b5bd98b",
+        "721ac74780e0c23261326ec2a917bc63b911cb43f3efec8eba283631a4c90f1a",
+        "02b34399512df43def45c15d1432cd215c02dde9c69e6648aed12be616e29b09",
+        "9d11907248f4cd0267d06a52586e6b4bdc31870ae2a14b9cea7663d6a3e0c633",
+        "8ba03dec2dd781984f95b0b99b5ae8a4c791c26a794a20c9a0297b15690095dc",
+        "85fede4521e2eef6ce0f628774b442d5e6a5afb8912eb6e3ac44ddbb5b5a6194",
+        "8e26f849f6e3ab64299a78f4ad4d40906ccc6e1513c5a8674f1c312f75b42a3f",
+        "69e544d7a3409d182000e8804e4be234a87979fdf964c9334dffbc50757554d2"
+      ]
     },
     {
       "title": "Конёк-горбунок. Часть 2. Продолжение.",
       "source_url": "https://telegra.ph/Konyok-gorbunok-CHast-2-Prodolzhenie-10-11",
       "content_hash": "e5693ca6c422b7b4101a108e8d87d8bdb80fd270b593d1b141d5d167a6612721",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/konyok-gorbunok-chast-2-prodolzhenie-e5693ca6c4.html"
+      "html_sha256": "272f9223af37fe743eb5030fe6f74d7709f1024874575d65d7593e9071bd766a",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/konyok-gorbunok-chast-2-prodolzhenie-e5693ca6c4.html",
+      "image_count": 3,
+      "expected_image_count": 3,
+      "image_sha256s": [
+        "ce6d97849fbbce73e7a47e6f5ff3a45a902344da9de069a5e5bda6f9a384d5d7",
+        "032aed2c5c63b6bba59d6891c1fe194a6556715f4f2d9c759e9ae68d651aca20",
+        "e9c58c240fe8835c1d7c95098229bdce89c285793dc1bff4a4bf1473f5525a2b"
+      ]
     },
     {
       "title": "Морской царь и Василиса Премудрая",
       "source_url": "https://telegra.ph/Morskoj-car-i-Vasilisa-Premudraya-10-12",
       "content_hash": "1284b03b1e92df69ec13c705bce7755ded536ef6213e94e989ef3049d910250f",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/morskoy-tsar-i-vasilisa-premudraya-1284b03b1e.html"
+      "html_sha256": "f37a8bf9ddbff99e6a0557389bdab110dceec7825a045ebc58abc151f325e148",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/morskoy-tsar-i-vasilisa-premudraya-1284b03b1e.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "a0a971a35999d6c0bf42db74d8cd81c102130e68a93e79ebc6e8559f300c03cf"
+      ]
     },
     {
       "title": "Мышонок и Карандаш",
       "source_url": "https://telegra.ph/Myshonok-i-Karandash-10-12",
       "content_hash": "708457c32152ea155f3d811136907fea2d49045d18de6d487fcc81986fd859bd",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/myshonok-i-karandash-708457c321.html"
+      "html_sha256": "a4dd00cdcdde9fa123b944e4e133303d950db575a8ba1ed44c557e9e303ef970",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/myshonok-i-karandash-708457c321.html",
+      "image_count": 13,
+      "expected_image_count": 13,
+      "image_sha256s": [
+        "da03770ed62bde7eff3aa88bf11c1b182d3ffce4fd5e23cbcf9bc478c84e13c0",
+        "9c63797da8d321d2830d5ab806ad83f3e43f04576a46c837323ec8ac3bcf9a2a",
+        "9875d03bfc5398181bb75d5fb30ef5524699af9b60fbd5a6f1eb2e551a65c721",
+        "b94d47d03c6472c41ed909fa1c1e620d5f51e3ee243d9722b58f664d0b112919",
+        "5e8a7344baee5baa8455f91285b5a8fa8c391848923fa3e8dd9cab7f81b853f4",
+        "198c3d2c6c4b59e100bca9ca1680c1741665609ad7d8b4d7fdd91d351e63b62b",
+        "aa59e4f1edb6051641cecf789864938ef494d781473cbdf6b40a8d8cba307194",
+        "33429f62843fc9a174a36c8b5ebd94199cef181dd608ddb93655f06345818604",
+        "5218936a5892aa8f5f1c697c3e207702a910a9d6f965ff561f71f344fb8d0d5d",
+        "f2b671de5ebbba10a8e1a520701700b460fb4772452b05107f9030f84ec7c752",
+        "93ff6a414116bf63ee878d721c59c6fa672160720f2a0118e60d5ee1154977dd",
+        "29afb9c83708530f5707d222a66b864e9e69ec976776f60834872e7757abbb04",
+        "b59b7d19b468bde5ecd15e3c66f8b7c29aa6f9f0a0373f53aa5908c1045a1494"
+      ]
     },
     {
       "title": "Винни-Пух и все-все-все. Продолжение 3.",
       "source_url": "https://telegra.ph/Vinni-Puh-i-vse-vse-vse-Prodolzhenie-3-10-15",
       "content_hash": "7ffc19a795d0c062b2ed1f540137f26275ea2dfc5cecb6db07bf61c50c1a07f4",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/vinni-pukh-i-vse-vse-vse-prodolzhenie-3-7ffc19a795.html"
+      "html_sha256": "2b08a5e5095e306f990e3def2d44541280a2b350f3b197de9d2aacb8f7e1345d",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/vinni-pukh-i-vse-vse-vse-prodolzhenie-3-7ffc19a795.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "719aee204198dd5c80efcba6cc77912035a84abda5657d01312ab737d2fcd7b0"
+      ]
     },
     {
       "title": "Учёная обезьянка",
       "source_url": "https://telegra.ph/Uchyonaya-obezyanka-10-12",
       "content_hash": "2b54625c0cecc4dc38b347ffda65336f4a55e2a0d1024ef37187503788873f2d",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/uchyonaya-obezyanka-2b54625c0c.html"
+      "html_sha256": "5fc753d9510d22a9a6ee5b9f268fae2b04544b0dee1c3785900d59f13c0e0d40",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/uchyonaya-obezyanka-2b54625c0c.html",
+      "image_count": 6,
+      "expected_image_count": 6,
+      "image_sha256s": [
+        "744a73c6398b9a421df9c88a640fc70c7c1a8602d21736a526aaa1f7ca707170",
+        "b718e1c41e7af5ea52e0ba51206d6622d61311b09aa2c85494c13d143f9b528a",
+        "91903357362cceecbd3be854833f5467eebed38bc89d313d5fc1938a1f87d223",
+        "7ee4f317eb5ae6675dc219f5d03d63c1cdb699897cb0b3075c8d7a0145df4280",
+        "160bc8c9701a2458ed983c893039efa18e78b9c3e9ffb24a188c4cf536526a4f",
+        "f7732ba1b77fde7d0e093b382cf90e52b6a644ad80668cb8a8b0cc614065fc4d"
+      ]
     },
     {
       "title": "Конёк-горбунок. Часть 3.",
       "source_url": "https://telegra.ph/Konyok-gorbunok-CHast-3-10-15",
       "content_hash": "a2d2e6fc98592f21cd7ffedb47231bae13c7c981fb4720e5e69beb4343a39cf1",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/konyok-gorbunok-chast-3-a2d2e6fc98.html"
+      "html_sha256": "ac5acfc4c07565a21ce9d0ac81838970bf6538f5ae33e14a6a4a135474aa6de1",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/konyok-gorbunok-chast-3-a2d2e6fc98.html",
+      "image_count": 9,
+      "expected_image_count": 9,
+      "image_sha256s": [
+        "327a7265da4ab2c72075eeb4ee4ad93228012804e25d00159b7a03826eb3cae1",
+        "5ca13ea46e81f26b53aec603892d1d774fd8c12d34c3e1e79143903c632f2636",
+        "858a1eb93bbf568f4cc8d3f75282e0ea9041267ade24561fcb001078b4f83450",
+        "0d4b3071eba7c0ee9e35c8d7e9a3c6f03d0e2591fc25610e2c6dcee6b948784e",
+        "99f3e24718768875155df2186a35f0968385487c48ad6eca37e591d86aedcced",
+        "9158f93795a29d483d4fcfb2b1421607e52b6305939e94c5c3b4f486d22dd4ce",
+        "495e9e4167c7e26be671493020f806d31f778ab36b16947466a57a9a8042ecae",
+        "0b6ed92733960d1b3f1ffddd42c853cbd675718d7d3d068c2211c21341bb857f",
+        "4f16b85d246c3c8d120d658fb5ccfbcb1120c2599da9c3bed795c7b022eaf077"
+      ]
     },
     {
       "title": "Багаж.",
       "source_url": "https://telegra.ph/Bagazh-10-12",
       "content_hash": "83170491bb19c8cdd3982ad198db9396374bdfdcb2d700b616ba5e767f7eeef8",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/bagazh-83170491bb.html"
+      "html_sha256": "dda17673dd6ab015129b4eeda6f933a2a00ecc781be679f83832a7e8c8c44f6b",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/bagazh-83170491bb.html",
+      "image_count": 7,
+      "expected_image_count": 7,
+      "image_sha256s": [
+        "0090cdd0311e5f69eeea1afd897d9a4670edc806989abfa3df24410fa751ce50",
+        "d7eb96229f44732894fcd76e134084cdacfac3e1d8b6f4cf37325781e7077451",
+        "8f77ab5c3f81e445cf194653e3f1a33112435541019838430f5df8bbac65dc20",
+        "3b37b9c91662aca929418c46dcbab9c4ff5f315e202fea3a3adf012bba2c6616",
+        "84c2b59ff1269cee808904c8fd484216f94afae85d8825c491c13f9a130df7d6",
+        "a619a03938742c370e15873002fb4cb32e6b1781472d3541ad1c222664552b65",
+        "34a5b65be1ca0b5c4cb8f1949ed6bf4efa180c6a0dfb7fa3d9b87bba517a417a"
+      ]
     },
     {
       "title": "Домовёнок Кузя - продолжение -12.",
       "source_url": "https://telegra.ph/Domovyonok-Kuzya---prodolzhenie--12-10-15",
       "content_hash": "cb3c2b7beeeb5934eee02b137a5f32f4ac5871bf437d9a176fc04b84f97f3ecc",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/domovyonok-kuzya---prodolzhenie--12-cb3c2b7bee.html"
+      "html_sha256": "932f600ad38db8fc1317899031596d9b860ff2b72a3ef16a21ed80b8b921fcab",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/domovyonok-kuzya---prodolzhenie--12-cb3c2b7bee.html",
+      "image_count": 4,
+      "expected_image_count": 4,
+      "image_sha256s": [
+        "767dacaaeddcdcbd5699f287bdd27d890ef7d8ae671b68dc85068b6875241327",
+        "c6ceb628d45f997e4b0548e91b60bced785c7afe7aa3327ab58021f927a8c3c5",
+        "496129620409885b7a3fa4b578ae14d8e54b1a7fc75ff2e37c94a19681333a6b",
+        "22d598cd7bc80f009412872c7f73300088b496f3c61b5c7e8afd3b4931ba4ac9"
+      ]
     },
     {
       "title": "Сказка об умном мышонке",
       "source_url": "https://telegra.ph/Skazka-ob-umnom-myshonke-10-12",
       "content_hash": "d1390f090f54b11c4a802a071de94234ff9f8e649d44bc313a820ab1b968edfb",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/skazka-ob-umnom-myshonke-d1390f090f.html"
+      "html_sha256": "2a9c5117010582fa02ad14b4a463b65f72079efd55590748bd7fb331975b35f3",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/skazka-ob-umnom-myshonke-d1390f090f.html",
+      "image_count": 8,
+      "expected_image_count": 8,
+      "image_sha256s": [
+        "fe52d60c7fa0fd1167c5990ab865f97379480f703c24304e3b381d565124cdca",
+        "930f7510accf9ededbd1f469c5981132e6b71aadf60c798926810d0cc081c2e5",
+        "1947370f2b1aa606a8ba1249948b81779a497d1ea7a2a369cefd1b4eb01875bc",
+        "57df461a77f66451f43e4402bba5696d62a197bb68039c6b8e8c100cacb5b691",
+        "31081c5bc70eb73e4528b85e3c69d6e31696a39431e68b2847aa7a35afbc8c31",
+        "ee341bfd9e2afb76203106ba49c1d6075d960805f289c28cfab2e821b9cc9e8c",
+        "42d636e66388244f7269f3323c35ef3cc9f5881bf975c1f11b99771423f64ed4",
+        "c817f0f9812dc3ba09e8f97f31692fce15424db79d5bc4d19170103c1dcc8c13"
+      ]
     },
     {
       "title": "Царевна Несмеяна",
       "source_url": "https://telegra.ph/Carevna-Nesmeyana-10-15",
       "content_hash": "ce32d57573e56d7b90d17504a0fe5bfdfd74723fe09fc456d9fa348fad8b8b0c",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/tsarevna-nesmeyana-ce32d57573.html"
+      "html_sha256": "7e1ec1629786c760387b9606a2347daa7e05f128f6dbc1faee9e1df8c19e2095",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/tsarevna-nesmeyana-ce32d57573.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "d9179c022c20f0581f35cfff367e2e1553f32bdb316e0e91145d96ffc743fb6f"
+      ]
     },
     {
       "title": "Следствие ведут Колобки. Следствие третье. ОГРАБЛЕНИЕ ТРЕТЬЯКОВСКОЙ ГАЛЕРЕИ. Продолжение.",
       "source_url": "https://telegra.ph/Sledstvie-vedut-Kolobki-Sledstvie-trete-OGRABLENIE-TRETYAKOVSKOJ-GALEREI-Prodolzhenie-10-22",
       "content_hash": "b915de33f1e619d53c80692586c96c027ee014084cfb688cec4f0a060b61ac28",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/sledstvie-vedut-kolobki-sledstvie-trete-ograblenie-tretyakovskoy-galerei-prodolzhenie-b915de33f1.html"
+      "html_sha256": "9c16f547ffb4e1476c93695dca696c79fb7fb5827b5161342849db4c957e1c75",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/sledstvie-vedut-kolobki-sledstvie-trete-ograblenie-tretyakovskoy-galerei-prodolzhenie-b915de33f1.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "de4d42d0d52f620988e4a3cd762b82587faa9320741fcee5ba4fe8afedb98e0b"
+      ]
     },
     {
       "title": "Песнь о Вещем Олеге",
       "source_url": "https://telegra.ph/Pesn-o-Veshchem-Olege-10-21",
       "content_hash": "badc461d757ae79dea197829d921c24d37e5888399fc98ea7136331568e318ae",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/pesn-o-veshchem-olege-badc461d75.html"
+      "html_sha256": "89637c7601727eb786e12f09b477454143511194772a5f2d24c96f850dbe6a78",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/pesn-o-veshchem-olege-badc461d75.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "4dc624fe9b009147d5d32567ca733c02ad828ebaf1fcd0c8d2213ba98337884f"
+      ]
     },
     {
       "title": "Лиса и волк",
       "source_url": "https://telegra.ph/Lisa-i-volk-10-21",
       "content_hash": "59d982866c2b27b7ea26a758da4bf9a080b4c651284c4a38f0914e1cda9b92c6",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/lisa-i-volk-59d982866c.html"
+      "html_sha256": "1e5906102a3eba3d028846cdee7c483e77e8ac4da77d066a69a264a6946bc77c",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/lisa-i-volk-59d982866c.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "d34a5de9664ce4e25056ac8312f103036529a48afec69cd9b0c5e849e462ce0e"
+      ]
     },
     {
       "title": "Конёк-горбунок. Часть 3. Продолжение.",
@@ -628,7 +1104,13 @@
       "title": "Ель.",
       "source_url": "https://telegra.ph/El-11-11",
       "content_hash": "b1ba3fdcf96060982b5bafaa2b1a6711c41c9376f6d8e73f20885e014cc43ad7",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/el-b1ba3fdcf9.html"
+      "html_sha256": "3393d07938ffe3d05210b5b5488b72f977a749e42a16e92584347068f2745dbd",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/el-b1ba3fdcf9.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "70797cd36a99755f8b6367254ecdd84085259fd859daed525683d43fde35279a"
+      ]
     },
     {
       "title": "Умная собачка Соня",
@@ -718,7 +1200,28 @@
       "title": "Непослушные малыши",
       "source_url": "https://telegra.ph/Neposlushnye-malyshi-11-27",
       "content_hash": "673e0cfed1ff6cd3420324298d7b0bc25ba1b6e92c015cef98957216e3cb35a9",
-      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/neposlushnye-malyshi-673e0cfed1.html"
+      "html_sha256": "78def8a11a54a76ede449f221ea8810e0ecc0c846b048545be0fbf663235faad",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/neposlushnye-malyshi-673e0cfed1.html",
+      "image_count": 4,
+      "expected_image_count": 4,
+      "image_sha256s": [
+        "ff96beb06411a0964810b2d445564163db666825926db701461f03a0f5ad651e",
+        "9a0be69b9cdcb2a344cda4ade8024876b2c6df8886039a48f21d9064526fc547",
+        "9f03bedc138d1424a1d508f121991714f5331ec9524c226460db08e221ab552b",
+        "c53476957cd65f90e38caa73daab8f328d7359c6b09eb088f2602665a8381f94"
+      ]
+    },
+    {
+      "title": "Винни-Пух и все-все-все.Глава восьмая, в которой Кристофер Робин организует “искпедицию” к Северному полюсу.",
+      "source_url": "https://telegra.ph/Vinni-Puh-i-vse-vse-vseGlava-vosmaya-v-kotoroj-Kristofer-Robin-organizuet-iskpediciyu-k-Severnomu-polyusu-12-02",
+      "content_hash": "8000b6e1aa557e879e97833b3a0b057b9edaaf26315bd23d77bb893fe465b06c",
+      "html_sha256": "635646e8ab7288351534911ff8efb50a389504d81cb857a36cce52f1c9631a4e",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/vinni-pukh-i-vse-vse-vse-glava-vosmaya-v-kotoroy-kristofer-robin-organizuet-iskpeditsiyu-k-severnomu-polyusu-8000b6e1aa.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "58f8b3040048cb8a18596a999fd37155cae3211aa211fc3a6f3ee907c5374171"
+      ]
     }
   ]
 }
