@@ -1222,6 +1222,18 @@
       "image_sha256s": [
         "58f8b3040048cb8a18596a999fd37155cae3211aa211fc3a6f3ee907c5374171"
       ]
+    },
+    {
+      "title": "День рождения дяди Фёдора",
+      "source_url": "https://telegra.ph/Den-rozhdeniya-dyadi-Fyodora-12-02",
+      "content_hash": "d669e5870807eab31957ed60f9bab11546bf58d1fe4fb252981293cfb75646a3",
+      "html_sha256": "d78a8015ca54ea91b97f9ed3d2b4caf7ee779c62410392fe6df64f7b53ad542a",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/den-rozhdeniya-dyadi-fyodora-d669e58708.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "937d6cf876fcc7ca2e2101c9751ea449c224c63f0a3ad396d19dd8ed6cfe20c2"
+      ]
     }
   ]
 }
