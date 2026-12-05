@@ -1234,6 +1234,18 @@
       "image_sha256s": [
         "937d6cf876fcc7ca2e2101c9751ea449c224c63f0a3ad396d19dd8ed6cfe20c2"
       ]
+    },
+    {
+      "title": "Домовенок Кузька и Бабёныш-Ягёныш. Продолжение 4.",
+      "source_url": "https://telegra.ph/Domovenok-Kuzka-i-Babyonysh-YAgyonysh-Prodolzhenie-4-12-02",
+      "content_hash": "0b03bebdbe3dc304623f82a00fb668bbfaafe49d34396c49934d913324a5da38",
+      "html_sha256": "0443d19ad0ebde9756d334fb81db0fe57fa21b9219b9ed03b9512daf16c5cb7f",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/domovenok-kuzka-i-babyonysh-yagyonysh-prodolzhenie-4-0b03bebdbe.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "71383cd97d7578c4372a3b61fef6cd2f991cffa3e5df033a684d2fc56cc17b02"
+      ]
     }
   ]
 }
