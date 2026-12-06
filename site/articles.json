@@ -1246,6 +1246,31 @@
       "image_sha256s": [
         "71383cd97d7578c4372a3b61fef6cd2f991cffa3e5df033a684d2fc56cc17b02"
       ]
+    },
+    {
+      "title": "Шутки",
+      "source_url": "https://telegra.ph/SHutki-12-02",
+      "content_hash": "be34bd046425302a42ae71e81c53fbe47c03d6ef976b0d3a63e0af0b5bbd797d",
+      "html_sha256": "30aaedd16da974ebebd56482c7edaeae9e1f7b1987cbd1977b6d8345a2b60b4d",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/shutki-be34bd0464.html",
+      "image_count": 14,
+      "expected_image_count": 14,
+      "image_sha256s": [
+        "f4fe20e7a39385bdebfd731ed48b4697c3ed2d5b5bf07ad48681709f4d82b965",
+        "346928a23b9114c3b7dd2c0bb3e9d47436dd6b0435bdaddd881eacdc2c5cc3fd",
+        "262baa411119b07991ba4cc9167b607f1c1de741267d2997cf965affb9fac4df",
+        "bcad9a57552a10e043dc1bc2b054ffbb44792a287d0921c3a13494f97289acf0",
+        "c490b399edfbe3733573c04a967712961f65891e534761cd61974110190c5f06",
+        "dc7803ebe3422eac99e9dc648f214ddbb6eb037ce2261939bbf5d5361c8486fb",
+        "cee8fc817cb25db93cdf33508b3b8886c6160cc3db2354defcffa9c0900966be",
+        "681140149132cd0562764d968db4c4b65016068101a83f68085c4cad86bbe5e9",
+        "ffe253b06e0f254192383e582b42f42155f89a11dc90a6691cd4603a4b564d0b",
+        "d8a78575e9aa3d2ce9968fa914c5e9cfb4ad0b9025c0862af2cd05062037f746",
+        "18eb9cd7121a4e9b96154744bbe82cb4934c96545396327cb3e41968f09eb56e",
+        "eb66ccb268f6b70cdf4b8a6f2f60a746f140b29e6ebf46a192a9c67ce6314dc9",
+        "48136b7b783df65ccd424aa10afe87c225c8a2eee9f4ef3465a854279a8cd92c",
+        "bbc507212e6808eb0bed76c2256929bfc33ef713536b9e9a23301a81c76b126a"
+      ]
     }
   ]
 }
