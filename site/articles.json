@@ -1271,6 +1271,18 @@
         "48136b7b783df65ccd424aa10afe87c225c8a2eee9f4ef3465a854279a8cd92c",
         "bbc507212e6808eb0bed76c2256929bfc33ef713536b9e9a23301a81c76b126a"
       ]
+    },
+    {
+      "title": "Тётя дяди Фёдора, или Побег из Простоквашино. Глава 1 – ПИСЬМО.",
+      "source_url": "https://telegra.ph/Tyotya-dyadi-Fyodora-ili-Pobeg-iz-Prostokvashino-Glava-1--PISMO-12-02",
+      "content_hash": "27b6ae31faf5e5c43a6a48750b91933364023bd70c0d95490c079a60b12f2bb2",
+      "html_sha256": "125d096ebc5d1d966bfc4439fcb4a0fa5e864c665d477e756e8f2d3047e28018",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/tyotya-dyadi-fyodora-ili-pobeg-iz-prostokvashino-glava-1-pismo-27b6ae31fa.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "e7a5eda3b0d2e17cac973e2a6a8433a2f2d15ce8cfc9ad96275890e8257b3c45"
+      ]
     }
   ]
 }
