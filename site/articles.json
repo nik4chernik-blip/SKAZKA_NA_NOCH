@@ -1283,6 +1283,18 @@
       "image_sha256s": [
         "e7a5eda3b0d2e17cac973e2a6a8433a2f2d15ce8cfc9ad96275890e8257b3c45"
       ]
+    },
+    {
+      "title": "Что значит досуг.",
+      "source_url": "https://telegra.ph/CHto-znachit-dosug-11-28",
+      "content_hash": "a80011724a928045cdfc2b5aef395e3aa3c359e0a86ef0e07fdad902b04d5fd1",
+      "html_sha256": "abcb2751abcda141f0714731bd162098acdb8fc2c4ab9e0cd27f6b5ae3b9927b",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/chto-znachit-dosug-a80011724a.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "9ab0c34d4ba670cf302d2a8092124e810e6195ff24df57d112d65cb651fcd569"
+      ]
     }
   ]
 }
