@@ -1295,6 +1295,22 @@
       "image_sha256s": [
         "9ab0c34d4ba670cf302d2a8092124e810e6195ff24df57d112d65cb651fcd569"
       ]
+    },
+    {
+      "title": "Страшный рассказ",
+      "source_url": "https://telegra.ph/Strashnyj-rasskaz-12-02",
+      "content_hash": "4a744ea9385a0583d4d3b5b66b1ac8d58b5a49d07c814d00f62d88e3df8628f9",
+      "html_sha256": "8f0078b6fd99636b5d2e0c1b58b961aea90eb69ad068ea75b201e4590c7f1198",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/strashnyy-rasskaz-4a744ea938.html",
+      "image_count": 5,
+      "expected_image_count": 5,
+      "image_sha256s": [
+        "410c1a8453c98bb924ab5a8fbb1df09ce6abf964870f85b23ef805aa0e9f8376",
+        "974a8b19fc2af8d4e3b66153b946c0d478fce3c3f0dc4b8657901272a945b9df",
+        "370f9d7ee0bd6b0c4ab3c89902b94dd0cc47397ab96e24a751ab3db3b4d03034",
+        "622ddfe8a6a2e73a3a014d3a3fb07ff853241270abf9c4726d5774d41083f682",
+        "2ee3d2c39033ad20d2e38bcca1f7c6f4684f2f1a1bea952777a84309d8c1553d"
+      ]
     }
   ]
 }
