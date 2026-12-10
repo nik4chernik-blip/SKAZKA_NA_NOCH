@@ -1311,6 +1311,18 @@
         "622ddfe8a6a2e73a3a014d3a3fb07ff853241270abf9c4726d5774d41083f682",
         "2ee3d2c39033ad20d2e38bcca1f7c6f4684f2f1a1bea952777a84309d8c1553d"
       ]
+    },
+    {
+      "title": "Умная собачка Соня. Продолжение 4.",
+      "source_url": "https://telegra.ph/Umnaya-sobachka-Sonya-Prodolzhenie-4-12-10",
+      "content_hash": "ff52499fcf47621fd9be4112711b6d9e0c4df2cc876358b05e66fab858f012a8",
+      "html_sha256": "52e1ab03f727858c6ba7bdfee164853be99848a50b3ef8ee4c7d104cd541725c",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/umnaya-sobachka-sonya-prodolzhenie-4-ff52499fcf.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "5aed783573b0789ef62f618232e145631b9ba34e1cbefbc5cfd2aa61892edd4b"
+      ]
     }
   ]
 }
