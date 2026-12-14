@@ -1335,6 +1335,18 @@
       "image_sha256s": [
         "c2883ee91c28d56dd36bb7046a5263a95d7ec7f1f696b4289597e7bcfc2511f8"
       ]
+    },
+    {
+      "title": "Винни-Пух и все-все-все.Глава девятая, в которой Пятачок совершенно окружен водой.",
+      "source_url": "https://telegra.ph/Vinni-Puh-i-vse-vse-vseGlava-devyataya-v-kotoroj-Pyatachok-sovershenno-okruzhen-vodoj-12-10",
+      "content_hash": "96b877933c2d88ed653737dda07268ef1e808e73ddf08e7541f5f7e42915aa2a",
+      "html_sha256": "1a4ed2738ee25f2d08e1de00e0152105dc3a8952bbb6131ba3a31d6824d37a85",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/vinni-pukh-i-vse-vse-vse-glava-devyataya-v-kotoroy-pyatachok-sovershenno-okruzhen-vodoy-96b877933c.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "c211fae77de7e68da179d974e18757c6ffb9a1238ae120b1f040b50fbda728c4"
+      ]
     }
   ]
 }
