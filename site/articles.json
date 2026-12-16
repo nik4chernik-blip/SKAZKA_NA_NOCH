@@ -1347,6 +1347,18 @@
       "image_sha256s": [
         "c211fae77de7e68da179d974e18757c6ffb9a1238ae120b1f040b50fbda728c4"
       ]
+    },
+    {
+      "title": "Тётя дяди Фёдора, или Побег из Простоквашино. Глава 2 – ТЕЛЕГРАММА.",
+      "source_url": "https://telegra.ph/Tyotya-dyadi-Fyodora-ili-Pobeg-iz-Prostokvashino-Glava-2--TELEGRAMMA-12-10",
+      "content_hash": "601732bdd03ff43970a07acb0c6c0bf8fef8b351ac666bd0132bc4dea4e1c7a3",
+      "html_sha256": "c11ab589c16814d8340f847df81e945fdab8a53cee29bdc27d1dd87774723dc4",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/tyotya-dyadi-fyodora-ili-pobeg-iz-prostokvashino-glava-2-telegramma-601732bdd0.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "df5777880057eadacb7a608eaf15d74c3fc9839698e9e3800c2d388ed154e7ad"
+      ]
     }
   ]
 }
