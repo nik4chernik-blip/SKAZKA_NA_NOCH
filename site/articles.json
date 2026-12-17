@@ -1359,6 +1359,18 @@
       "image_sha256s": [
         "df5777880057eadacb7a608eaf15d74c3fc9839698e9e3800c2d388ed154e7ad"
       ]
+    },
+    {
+      "title": "Ёжик в тумане",
+      "source_url": "https://telegra.ph/YOzhik-v-tumane-12-17",
+      "content_hash": "f86b3314c1cf26f155cd2d6353c4a83c044efdae803fbf0590e5e28093ab0858",
+      "html_sha256": "5a06576fecab8ece3142f7fba9a138a764889a4026311d072e300bed605c136e",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/yozhik-v-tumane-f86b3314c1.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "4e1ab50d4ec0ff72b40c710a9a3526cec40cd50a0210127fb40f977eec277b53"
+      ]
     }
   ]
 }
