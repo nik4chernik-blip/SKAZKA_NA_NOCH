@@ -1383,6 +1383,18 @@
       "image_sha256s": [
         "d239aefd8f66a4a53b00fbf00b95b72426bd4684f61d45d0834915cc2d4e0f29"
       ]
+    },
+    {
+      "title": "Два жадных медвежонка",
+      "source_url": "https://telegra.ph/Dva-zhadnyh-medvezhonka-12-17",
+      "content_hash": "44342b8f02bf1fb775f25a8299b1bb73df4415a9eaf303b78c5c1ab8a5cddc6d",
+      "html_sha256": "0abd0884659bcf0a38664eb034c80cf409676f5909dcd90480c3a9d87f76a919",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/dva-zhadnykh-medvezhonka-44342b8f02.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "4b226f322e912188e0a874def1848999c6f059393f43083adc08ae7ffde63bfe"
+      ]
     }
   ]
 }
