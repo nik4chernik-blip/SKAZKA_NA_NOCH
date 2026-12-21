@@ -1407,6 +1407,18 @@
       "image_sha256s": [
         "7b7c363b9a96ae8f1413081a9a6a9d4a9248e84417a4eb407b820e82293c4495"
       ]
+    },
+    {
+      "title": "Никита — охотник.",
+      "source_url": "https://telegra.ph/Nikita--ohotnik-12-17",
+      "content_hash": "5b8088ad6d4162d26340d8f9d94b119c8bf770924f9628f105c34c922c22dce5",
+      "html_sha256": "d648d2c4275ff3748a206d1eacd1d90aceba5d683f6b58316c6cd889f1c86d1c",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/nikita-okhotnik-5b8088ad6d.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "1f107e7d52e98b0f3f62916a3b87bda16cf1672edd77891f9c7862f8bc50e27b"
+      ]
     }
   ]
 }
