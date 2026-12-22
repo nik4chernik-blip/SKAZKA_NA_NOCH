@@ -1419,6 +1419,18 @@
       "image_sha256s": [
         "1f107e7d52e98b0f3f62916a3b87bda16cf1672edd77891f9c7862f8bc50e27b"
       ]
+    },
+    {
+      "title": "Винни-Пух и все-все-все. Глава десятая, в которой для Иа-Иа строят дом на пуховой опушке",
+      "source_url": "https://telegra.ph/Vinni-Puh-i-vse-vse-vse-Glava-desyataya-v-kotoroj-dlya-Ia-Ia-stroyat-dom-na-puhovoj-opushke-12-17",
+      "content_hash": "e66ba66a425e9033050ba6ab2b12546e6c2be1d388ee19bab63aa770e8befeca",
+      "html_sha256": "037bccfa0e31a7a171df36563b4112127f6d20fd0a3be3cc3f0cb77ebb849246",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/vinni-pukh-i-vse-vse-vse-glava-desyataya-v-kotoroy-dlya-ia-ia-stroyat-dom-na-pukhovoy-opushke-e66ba66a42.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "f2fde68bb5a819913d65053eec33cea75521cc64055550e71877bbe36b5cc544"
+      ]
     }
   ]
 }
