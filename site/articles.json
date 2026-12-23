@@ -1431,6 +1431,18 @@
       "image_sha256s": [
         "f2fde68bb5a819913d65053eec33cea75521cc64055550e71877bbe36b5cc544"
       ]
+    },
+    {
+      "title": "Чего на свете не бывает",
+      "source_url": "https://telegra.ph/CHego-na-svete-ne-byvaet-12-17",
+      "content_hash": "63b9e8889918c940ddbcf81ed1fbbf6ca68e4cf1e80d65357ff05e92748e6a70",
+      "html_sha256": "f2a524b2518ac3b74591c794b13a81f8ea221f0bfc385fc2b74bcb38cabeda66",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/chego-na-svete-ne-byvaet-63b9e88899.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "c07179414c111f3973edceb21870e272efb496ecdfc2b0a23d6bdefc027e522f"
+      ]
     }
   ]
 }
