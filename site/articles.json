@@ -1443,6 +1443,18 @@
       "image_sha256s": [
         "c07179414c111f3973edceb21870e272efb496ecdfc2b0a23d6bdefc027e522f"
       ]
+    },
+    {
+      "title": "Тётя дяди Фёдора, или Побег из Простоквашино. Глава 3 – НОЧЬ.",
+      "source_url": "https://telegra.ph/Tyotya-dyadi-Fyodora-ili-Pobeg-iz-Prostokvashino-Glava-3--NOCH-12-17",
+      "content_hash": "b96df3bac556af289bf552653c9f1b93019567fe785f0509b2bbadae15f4ea15",
+      "html_sha256": "22c6505a87271a743c6760a4c07a4ee96e634652330d6ccf7345a2d9665714f3",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/tyotya-dyadi-fyodora-ili-pobeg-iz-prostokvashino-glava-3-noch-b96df3bac5.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "82aaa8ef79f08659f2b489d9601464bc6d689d8534ea65304a5a287c954a4e12"
+      ]
     }
   ]
 }
