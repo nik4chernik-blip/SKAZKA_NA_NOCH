@@ -1455,6 +1455,25 @@
       "image_sha256s": [
         "82aaa8ef79f08659f2b489d9601464bc6d689d8534ea65304a5a287c954a4e12"
       ]
+    },
+    {
+      "title": "Сказка про зайца.",
+      "source_url": "https://telegra.ph/Skazki-pro-zajca-12-24",
+      "content_hash": "5174a140c6ba2d9c15767b04ded652fa504e31ce58e7ddeb42e15a1f90cd7a04",
+      "html_sha256": "4d790f5f2e8adad757bf5d2a0c7d0f26c5cf6c72f95d288ea769bbea88bd7036",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/skazka-pro-zaytsa-5174a140c6.html",
+      "image_count": 8,
+      "expected_image_count": 8,
+      "image_sha256s": [
+        "f6e1f7aa3fd3d62cd9494897f975e81cb09ddbdae3a263bc0715674051221e6c",
+        "254b9785bac30187aa8ac09b389777f1e87c61a14493d7b959d58bde64dd154e",
+        "7e5f49828d636b9935aa1bb5a4398d016c8daab5a180a39b7ac7eb134940830b",
+        "5c7283796131f0bc5f196db0bbca2ac021de5209eadb4d10c9c91c2ac7ed562a",
+        "2f0bb9a4b882cb84ad4d5c075c6cdfce3dde223f9ac683e530549c018cf51ed9",
+        "82000fc9f0bc4f065dfd23e4305a0438ac8b0daaa1beea9f5fe8d96a72576f10",
+        "2d47cab0da96dc5b5aea1a5728ff2b80a10450b2949139502541e68c3e30a392",
+        "7f48c9f774075acb30b6a29c678958dc538edb40b8f0533e7ea741b728cc8976"
+      ]
     }
   ]
 }
