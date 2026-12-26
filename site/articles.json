@@ -1474,6 +1474,18 @@
         "2d47cab0da96dc5b5aea1a5728ff2b80a10450b2949139502541e68c3e30a392",
         "7f48c9f774075acb30b6a29c678958dc538edb40b8f0533e7ea741b728cc8976"
       ]
+    },
+    {
+      "title": "Винни-Пух и все-все-все. Глава одиннадцатая, в которой в лес приходит Тигра и завтракает.",
+      "source_url": "https://telegra.ph/Vinni-Puh-i-vse-vse-vse-Glava-odinnadcataya-v-kotoroj-v-les-prihodit-Tigra-i-zavtrakaet-12-23",
+      "content_hash": "e78ae480e2301b0681f4f8e8c0725c7f778e95e7741aa55a990d0701d5d180b4",
+      "html_sha256": "c121be7703e2d52b5546449561e7689b1ac077aca37ae90d213ec912f27dc0f1",
+      "url": "https://nik4chernik-blip.github.io/SKAZKA_NA_NOCH/articles/vinni-pukh-i-vse-vse-vse-glava-odinnadtsataya-v-kotoroy-v-les-prikhodit-tigra-i-zavtrakaet-e78ae480e2.html",
+      "image_count": 1,
+      "expected_image_count": 1,
+      "image_sha256s": [
+        "8f0af11f155c7a3d19f24b1324096bb3dad5184c81c9bbd40386bc8a5fa7cf01"
+      ]
     }
   ]
 }
